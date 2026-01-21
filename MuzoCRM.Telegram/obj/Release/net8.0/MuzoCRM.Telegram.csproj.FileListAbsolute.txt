@@ -1,0 +1,15 @@
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\bin\Release\net8.0\MuzoCRM.Telegram.deps.json
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\bin\Release\net8.0\MuzoCRM.Telegram.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\bin\Release\net8.0\MuzoCRM.Telegram.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\bin\Release\net8.0\MuzoCRM.Domain.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\bin\Release\net8.0\MuzoCRM.Domain.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.csproj.AssemblyReference.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.GeneratedMSBuildEditorConfig.editorconfig
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.AssemblyInfoInputs.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.AssemblyInfo.cs
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.csproj.CoreCompileInputs.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM..673269EB.Up2Date
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\refint\MuzoCRM.Telegram.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\MuzoCRM.Telegram.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Telegram\obj\Release\net8.0\ref\MuzoCRM.Telegram.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "YVFjt1mmaKiZUkY8xJZ8UNmnJGGEchTzaRgF8pKeBZk=",
+  "Source": "MuzoCRM.WebApi",
+  "BasePath": "_content/MuzoCRM.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

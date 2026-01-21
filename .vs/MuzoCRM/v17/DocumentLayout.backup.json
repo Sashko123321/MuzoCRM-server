@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\MuzoCRM\\MuzoCRM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|e:\\muzocrm\\muzocrm\\muzocrm.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|solutionrelative:muzocrm.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|e:\\muzocrm\\muzocrm\\muzocrm.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|solutionrelative:muzocrm.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|e:\\muzocrm\\muzocrm\\muzocrm.webapi\\muzocrm.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}|MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj|solutionrelative:muzocrm.webapi\\muzocrm.webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "MuzoCRM.WebApi\\appsettings.json",
+              "ToolTip": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\appsettings.json",
+              "RelativeToolTip": "MuzoCRM.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T00:44:32.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "MuzoCRM.WebApi\\Program.cs",
+              "ToolTip": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\Program.cs",
+              "RelativeToolTip": "MuzoCRM.WebApi\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T00:42:26.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MuzoCRM.WebApi",
+              "DocumentMoniker": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj",
+              "RelativeDocumentMoniker": "MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj",
+              "ToolTip": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj",
+              "RelativeToolTip": "MuzoCRM.WebApi\\MuzoCRM.WebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T00:42:23.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1883,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

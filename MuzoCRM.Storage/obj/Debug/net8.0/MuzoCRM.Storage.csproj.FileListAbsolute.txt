@@ -1,0 +1,17 @@
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Storage.deps.json
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Storage.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Storage.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Domain.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Domain.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.csproj.AssemblyReference.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.GeneratedMSBuildEditorConfig.editorconfig
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.AssemblyInfoInputs.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.AssemblyInfo.cs
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.csproj.CoreCompileInputs.cache
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM..97068D8A.Up2Date
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\refint\MuzoCRM.Storage.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.pdb
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\ref\MuzoCRM.Storage.dll
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\bin\Debug\net8.0\MuzoCRM.Storage.runtimeconfig.json
+E:\MuzoCRM\MuzoCRM\MuzoCRM.Storage\obj\Debug\net8.0\MuzoCRM.Storage.genruntimeconfig.cache
