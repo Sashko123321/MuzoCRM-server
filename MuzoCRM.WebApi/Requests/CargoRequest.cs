@@ -8,7 +8,6 @@ public class CargoRequest
     public double WeightKg { get; set; }
     public string? Dimensions { get; set; }
 
-    // 🔹 замість ClientName/ClientPhone тепер передається ClientId
     public int ClientId { get; set; } 
 
     public string? FromLocation { get; set; }

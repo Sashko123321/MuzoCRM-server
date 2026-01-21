@@ -11,13 +11,7 @@ public interface IUserRepository
     Task<User?> Add(User user);
     Task<User?> Update(User user);
     Task<User?> Delete(int id);
-
     Task<User?> GetByPhoneNumber(string phoneNumber);
-    
-    
-    // ---------------- Для Curator ----------------
-
-    // 🔥 refresh tokens
     Task<List<RefreshToken>> GetUserRefreshTokens(int userId);
     Task<RefreshToken?> GetRefreshToken(string token);
     Task AddRefreshToken(RefreshToken token);

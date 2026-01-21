@@ -17,7 +17,7 @@ public class CargoRepository : ICargoRepository
     public async Task<Cargo[]> GetCargos(CargoFilter filter)
     {
         var query = _context.Cargos
-            .Include(c => c.Client) // 🔹 ВАЖЛИВО
+            .Include(c => c.Client)
             .AsQueryable();
 
         if (!string.IsNullOrWhiteSpace(filter.SearchField))
@@ -77,7 +77,6 @@ public class CargoRepository : ICargoRepository
         }
         catch (DbUpdateConcurrencyException)
         {
-            // Тут можна залогувати або кинути спеціальну помилку
             throw new InvalidOperationException("Цей вантаж вже був змінений іншим користувачем.");
         }
     }

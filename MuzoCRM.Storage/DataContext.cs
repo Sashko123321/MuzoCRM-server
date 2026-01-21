@@ -19,15 +19,12 @@ public class DataContext : DbContext
     public DbSet<Carrier> Carriers { get; set; }
     public DbSet<RefreshToken> RefreshTokens { get; set; } = null!;
     public DbSet<OrderPayment> OrderPayment { get; set; } = null!;
-    public DbSet<Client> Clients { get; set; } = null!; // додано DbSet для Client
+    public DbSet<Client> Clients { get; set; } = null!;
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
 
-        /* =======================
-           Client
-        ======================= */
         modelBuilder.Entity<Client>(entity =>
         {
             entity.HasKey(c => c.Id);
@@ -57,16 +54,15 @@ public class DataContext : DbContext
             entity.Property(c => c.UpdatedAt)
                 .IsRequired();
 
-            // Один клієнт має багато вантажів
             entity.HasMany(c => c.Cargos)
                   .WithOne(cargo => cargo.Client)
                   .HasForeignKey(cargo => cargo.ClientId)
                   .OnDelete(DeleteBehavior.Restrict);
         });
 
-        /* =======================
-           Cargo
-        ======================= */
+        
+        
+        
         modelBuilder.Entity<Cargo>(entity =>
         {
             entity.HasKey(c => c.Id);
@@ -96,22 +92,20 @@ public class DataContext : DbContext
             entity.Property(c => c.TelegramMessageId)
                 .IsRequired(false);
 
-            // Cargo -> Client (N:1)
             entity.HasOne(c => c.Client)
                   .WithMany(c => c.Cargos)
                   .HasForeignKey(c => c.ClientId)
                   .OnDelete(DeleteBehavior.Restrict);
 
-            // Cargo -> Order (N:1, optional)
             entity.HasOne(c => c.Order)
                   .WithMany(o => o.Cargos)
                   .HasForeignKey(c => c.OrderId)
                   .OnDelete(DeleteBehavior.SetNull);
         });
 
-        /* =======================
-           Order
-        ======================= */
+
+        
+        
         modelBuilder.Entity<Order>(entity =>
         {
             entity.HasKey(o => o.Id);
@@ -126,28 +120,25 @@ public class DataContext : DbContext
                 .HasColumnType("decimal(5,2)")
                 .HasDefaultValue(0);
 
-            // Order -> User (N:1)
             entity.HasOne(o => o.User)
                 .WithMany(u => u.Orders)
                 .HasForeignKey(o => o.UserId)
                 .OnDelete(DeleteBehavior.Restrict);
 
-            // Order -> Carrier (N:1)
             entity.HasOne(o => o.Carrier)
                 .WithMany(c => c.Orders)
                 .HasForeignKey(o => o.CarrierId)
                 .OnDelete(DeleteBehavior.Restrict);
 
-            // Order -> OrderPayment (1:1)
             entity.HasOne(o => o.Payment)
                 .WithOne(p => p.Order)
                 .HasForeignKey<OrderPayment>(p => p.OrderId)
                 .OnDelete(DeleteBehavior.Cascade);
         });
 
-        /* =======================
-           OrderPayment
-        ======================= */
+
+        
+        
         modelBuilder.Entity<OrderPayment>(entity =>
         {
             entity.HasKey(p => p.Id);
@@ -160,9 +151,8 @@ public class DataContext : DbContext
                 .IsRequired();
         });
 
-        /* =======================
-           Carrier
-        ======================= */
+
+        
         modelBuilder.Entity<Carrier>(entity =>
         {
             entity.HasKey(c => c.Id);
@@ -200,9 +190,9 @@ public class DataContext : DbContext
                 .HasColumnType("nvarchar(max)");
         });
 
-        /* =======================
-           User
-        ======================= */
+
+        
+        
         modelBuilder.Entity<User>(entity =>
         {
             entity.HasKey(u => u.Id);

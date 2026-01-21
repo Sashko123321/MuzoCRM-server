@@ -72,7 +72,6 @@ public class ClientService
     
    public async Task<ClientResponse> AddClient(ClientRequest request)
 {
-    // Перевірка на дубль по телефону
     if (!string.IsNullOrWhiteSpace(request.Phone))
     {
         var existing = await _repository.GetByPhone(request.Phone);
@@ -148,7 +147,7 @@ public async Task<ClientResponse?> UpdateClient(int id, ClientRequest request)
         Type = updated.Type,
         Email = updated.Email,
         Phone = updated.Phone,
-        CargoCount = updated.Cargos.Count // або 0, якщо не підвантажуємо
+        CargoCount = updated.Cargos.Count
     };
 }
 

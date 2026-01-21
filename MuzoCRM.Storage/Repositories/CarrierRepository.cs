@@ -28,7 +28,6 @@ public class CarrierRepository : ICarrierRepository
             query = query.Where(c => c.IsActive == filter.IsActive.Value);
         }
 
-        // Якщо Limit = 0 => беремо всі записи
         if (filter.Limit > 0)
         {
             query = query

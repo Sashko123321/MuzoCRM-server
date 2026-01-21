@@ -18,8 +18,8 @@ public class CarrierController : ControllerBase
         _carrierService = carrierService;
     }
 
-    // Отримати список перевізників з фільтром
-    [Authorize] // ✅ Тільки авторизовані користувачі можуть доступ
+
+    [Authorize]
     [HttpGet]
     public async Task<IActionResult> Get([FromQuery] CarrierFilter filter)
     {
@@ -27,8 +27,7 @@ public class CarrierController : ControllerBase
         return Ok(result);
     }
 
-    // Отримати одного перевізника по ID
-    [Authorize] // ✅ Тільки авторизовані користувачі можуть доступ
+    [Authorize]
     [HttpGet("{id:int}")]
     public async Task<IActionResult> GetById(int id)
     {
@@ -39,8 +38,7 @@ public class CarrierController : ControllerBase
         return Ok(carrier);
     }
 
-    // Додати нового перевізника
-    [Authorize(Roles="Admin")] // ✅ Тільки авторизовані користувачі можуть доступ
+    [Authorize(Roles="Admin")]
     [HttpPost]
     public async Task<IActionResult> Create([FromBody] CarrierRequest request)
     {
@@ -48,8 +46,7 @@ public class CarrierController : ControllerBase
         return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
     }
 
-    // Оновити перевізника
-    [Authorize(Roles="Admin")] // ✅ Тільки авторизовані користувачі можуть доступ
+    [Authorize(Roles="Admin")]
     [HttpPut("{id:int}")]
     public async Task<IActionResult> Update(int id, [FromBody] CarrierRequest request)
     {
@@ -60,8 +57,7 @@ public class CarrierController : ControllerBase
         return Ok(updated);
     }
 
-    // Видалити перевізника
-    [Authorize(Roles="Admin")] // ✅ Тільки авторизовані користувачі можуть доступ
+    [Authorize(Roles="Admin")]
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {
@@ -72,8 +68,7 @@ public class CarrierController : ControllerBase
         return Ok(deleted);
     }
     
-    // PATCH для зміни стану активності
-    [Authorize(Roles="Admin")] // ✅ Тільки авторизовані користувачі можуть доступ
+    [Authorize(Roles="Admin")]
     [HttpPatch("{id:int}/toggle-activity")]
     public async Task<IActionResult> ToggleActivity(int id, [FromBody] bool isActive)
     {

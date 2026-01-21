@@ -4,7 +4,7 @@ namespace MuzoCRM.WebApi.Responces;
 
 public class OrderPaymentResponce
 {
-    public int Id { get; set; }  // <-- PaymentId
+    public int Id { get; set; }
     public int OrderId { get; set; }
     public int UserId { get; set; }
     public string UserName { get; set; } = null!;

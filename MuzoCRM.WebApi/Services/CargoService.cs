@@ -98,7 +98,6 @@ public class CargoService
 
 public async Task<CargoResponce> AddCargo(CargoRequest request)
 {
-    // Створюємо новий вантаж
     var cargo = new Cargo
     {
         Description = request.Description ?? string.Empty,
@@ -117,25 +116,20 @@ public async Task<CargoResponce> AddCargo(CargoRequest request)
         CreatedAt = TimeHelper.NowKyiv(),
     };
 
-    // Додаємо через репозиторій
     var created = await _repository.Add(cargo);
 
-    // 🔹 Публікація в Telegram
     var messageId = await _telegram.PublishCargoAsync(created);
     if (messageId.HasValue)
     {
         created.TelegramMessageId = (int)messageId.Value;
-        // Оновлюємо через репозиторій
         await _repository.Update(created);
     }
 
-    // Підвантажуємо Client, щоб точно мати ім'я та телефон
     if (created.Client == null && created.ClientId != 0)
     {
-        created = await _repository.Get(created.Id); // репозиторій має робити Include(c => c.Client)
+        created = await _repository.Get(created.Id);
     }
 
-    // Повертаємо DTO
     return new CargoResponce
     {
         Id = created.Id,
@@ -159,11 +153,9 @@ public async Task<CargoResponce> AddCargo(CargoRequest request)
 
    public async Task<CargoResponce?> UpdateCargo(int id, CargoRequest request)
 {
-    // Отримуємо вантаж через репозиторій
     var cargo = await _repository.Get(id);
     if (cargo == null) return null;
 
-    // Оновлюємо поля
     cargo.Description = request.Description ?? cargo.Description;
     cargo.WeightKg = request.WeightKg;
     cargo.Dimensions = request.Dimensions ?? cargo.Dimensions;
@@ -183,18 +175,15 @@ public async Task<CargoResponce> AddCargo(CargoRequest request)
 
     try
     {
-        // Оновлення через репозиторій, з concurrency
         updated = await _repository.Update(cargo);
         if (updated == null) return null;
     }
     catch (InvalidOperationException ex)
     {
-        // Конфлікт оновлення (Concurrency)
         _logger.LogWarning("Concurrency conflict while updating Cargo {CargoId}: {Message}", id, ex.Message);
         throw new InvalidOperationException("Цей вантаж вже був змінений іншим користувачем.");
     }
 
-    // 🔹 Telegram
     if (updated.TelegramMessageId.HasValue)
     {
         await _telegram.UpdateCargoAsync(updated);
@@ -205,19 +194,17 @@ public async Task<CargoResponce> AddCargo(CargoRequest request)
         if (messageId.HasValue)
         {
             updated.TelegramMessageId = (int)messageId.Value;
-            // Знову оновлюємо через репозиторій
             await _repository.Update(updated);
         }
     }
 
-    // Повертаємо DTO
     return new CargoResponce
     {
         Id = updated.Id,
         Description = updated.Description,
         WeightKg = updated.WeightKg,
         Dimensions = updated.Dimensions,
-        ClientName = updated.Client?.Name ?? "-",  // можливо, треба додатково підвантажити Client через репозиторій
+        ClientName = updated.Client?.Name ?? "-",
         ClientPhone = updated.Client?.Phone ?? "-",
         FromLocation = updated.FromLocation,
         ToLocation = updated.ToLocation,

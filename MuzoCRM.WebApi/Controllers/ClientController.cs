@@ -47,7 +47,6 @@ public class ClientController : ControllerBase
         }
         catch (InvalidOperationException ex)
         {
-            // Не 4xx/5xx, а інформаційна відповідь про дубль
             return Ok(new 
             { 
                 duplicated = true, 

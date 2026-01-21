@@ -17,7 +17,6 @@ public class CargoController : ControllerBase
         _cargoService = cargoService;
     }
 
-    // Отримати список вантажів з фільтром
     [Authorize] 
     [HttpGet]
     public async Task<IActionResult> Get([FromQuery] CargoFilter filter)
@@ -26,7 +25,6 @@ public class CargoController : ControllerBase
         return Ok(result);
     }
 
-    // Отримати вантаж по ID
     [Authorize] 
     [HttpGet("{id:int}")]
     public async Task<IActionResult> GetById(int id)
@@ -38,7 +36,6 @@ public class CargoController : ControllerBase
         return Ok(cargo);
     }
 
-    // Додати новий вантаж  
     [Authorize] 
     [HttpPost]
     public async Task<IActionResult> Create([FromBody] CargoRequest request)
@@ -47,7 +44,6 @@ public class CargoController : ControllerBase
         return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
     }
 
-    // Оновити вантаж
     [Authorize] 
     [HttpPut("{id:int}")]
     public async Task<IActionResult> Update(int id, [FromBody] CargoRequest request)
@@ -59,7 +55,6 @@ public class CargoController : ControllerBase
         return Ok(updated);
     }
 
-    // Видалити вантаж
     [Authorize(Roles = "Admin")] 
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
@@ -71,7 +66,6 @@ public class CargoController : ControllerBase
         return Ok(deleted);
     }
 
-    // PATCH для зміни стану активності
     [Authorize(Roles = "Admin")] 
     [HttpPatch("{id:int}/toggle-activity")]
     public async Task<IActionResult> ToggleActivity(int id, [FromBody] bool isActive)

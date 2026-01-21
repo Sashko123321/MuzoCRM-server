@@ -34,7 +34,6 @@ public class OrderService
         _telegram = telegram;
     }
 
-    // ---------------- Get all with filter ----------------
     public async Task<PagedResponse<OrderResponce>> GetOrders(OrderFilter filter, int currentUserId, RoleType role)
     {
         filter.Limit = filter.Limit <= 0 ? 8 : filter.Limit;
@@ -42,10 +41,8 @@ public class OrderService
 
         var stopwatch = Stopwatch.StartNew();
 
-        // Чистимо "мертві" замовлення
         await _orderRepo.DeleteOrdersWithoutCargos();
 
-        // Отримуємо сторінку замовлень
         IEnumerable<Order> ordersPage;
         if (role == RoleType.Admin)
         {
@@ -57,7 +54,6 @@ public class OrderService
                 .Where(o => o.UserId == currentUserId);
         }
 
-        // Загальна кількість
         var filterForCount = new OrderFilter
         {
             SearchField = filter.SearchField,
@@ -89,14 +85,12 @@ public class OrderService
         };
     }
 
-    // ---------------- Get by ID ----------------
     public async Task<OrderResponce?> GetOrderById(int id)
     {
         var order = await _orderRepo.Get(id);
         return order == null ? null : MapToResponce(order);
     }
 
-    // ---------------- Create ----------------
     public async Task<OrderResponce> CreateOrder(int userId, OrderRequest request)
     {
         var user = await _userRepo.Get(userId);
@@ -115,12 +109,10 @@ public class OrderService
             cargos.Add(cargo);
         }
 
-        // 🔒 Блокуємо Carrier
         carrier.IsActive = false;
         carrier.UpdatedAt = TimeHelper.NowKyiv();
         await _carrierRepo.Update(carrier);
 
-        // Активуємо Cargo
         foreach (var cargo in cargos)
         {
             cargo.IsActive = true;
@@ -141,7 +133,6 @@ public class OrderService
 
         var createdOrder = await _orderRepo.Add(order);
 
-        // Створюємо OrderPayment через репозиторій
         var payment = new OrderPayment
         {
             OrderId = createdOrder.Id,
@@ -154,7 +145,6 @@ public class OrderService
         return MapToResponce(createdOrder);
     }
 
-    // ---------------- Update status ----------------
     public async Task<OrderResponce?> UpdateStatus(int id, OrderStatus status)
     {
         var order = await _orderRepo.Get(id);
@@ -163,7 +153,6 @@ public class OrderService
         order.Status = status;
         order.UpdatedAt = TimeHelper.NowKyiv();
 
-        // Оновлюємо Carrier та Cargo залежно від статусу
         switch (status)
         {
             case OrderStatus.Pending:
@@ -185,7 +174,6 @@ public class OrderService
                 break;
         }
 
-        // Оновлюємо через репозиторії
         if (order.Carrier != null)
         {
             order.Carrier.UpdatedAt = TimeHelper.NowKyiv();
@@ -206,7 +194,6 @@ public class OrderService
         return updatedOrder == null ? null : MapToResponce(updatedOrder);
     }
 
-    // ---------------- Delete ----------------
     public async Task<OrderResponce?> DeleteOrder(int id)
     {
         var order = await _orderRepo.Get(id);
@@ -230,7 +217,6 @@ public class OrderService
         return deleted == null ? null : MapToResponce(deleted);
     }
 
-    // ---------------- Update payment status ----------------
     public async Task<OrderResponce?> UpdatePaymentStatus(int orderId, PaymentStatus paymentStatus, RoleType role)
     {
         if (role != RoleType.Admin)
@@ -244,7 +230,6 @@ public class OrderService
         return updated == null ? null : MapToResponce(updated);
     }
 
-    // ---------------- Helper ----------------
     private OrderResponce MapToResponce(Order order)
     {
         var userName = order.User != null 

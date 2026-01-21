@@ -17,14 +17,12 @@ public class PaymentService
         _orderRepo = orderRepo;
     }
 
-    // ---------------- Отримати всі платежі ----------------
     public async Task<OrderPaymentResponce[]> GetPayments(PaymentFilter filter)
     {
         var payments = await _paymentRepo.GetPayments(filter);
         return payments.Select(MapToResponce).ToArray();
     }
 
-    // ---------------- Оновити статус платежу ----------------
     public async Task<OrderPaymentResponce?> UpdateStatus(int id, UpdatePaymentStatusRequest request)
     {
         var payment = await _paymentRepo.Get(id);
@@ -35,7 +33,6 @@ public class PaymentService
         return updated == null ? null : MapToResponce(updated);
     }
 
-    // ---------------- Оновити відсоток платежу ----------------
     public async Task<OrderPaymentResponce?> UpdatePercentage(int id, UpdatePaymentPercentageRequest request)
     {
         var payment = await _paymentRepo.Get(id);
@@ -46,7 +43,6 @@ public class PaymentService
         return updated == null ? null : MapToResponce(updated);
     }
 
-    // ---------------- Отримати загальну суму по користувачу ----------------
     public async Task<UserTotalPaymentResponse?> GetTotalPaymentsByUser(int userId, PaymentStatus? status)
     {
         var payments = await _paymentRepo.GetUserPayments(userId, status);
@@ -71,11 +67,10 @@ public class PaymentService
         };
     }
 
-    // ---------------- HELPER: Мапінг OrderPayment -> Response ----------------
     private OrderPaymentResponce MapToResponce(OrderPayment payment)
     {
         var order = payment.Order;
-        if (order == null) return null!; // або кинь більш дружню помилку
+        if (order == null) return null!;
 
         var amountByCurrency = order.Cargos?
             .GroupBy(c => c.Currency)

@@ -3,13 +3,13 @@ using Microsoft.AspNetCore.Mvc;
 using System.Security.Claims;
 using MuzoCRM.WebApi.Responces;
 using MuzoCRM.WebApi.Services;
-using MuzoCRM.Domain.Models; // Для RoleType, якщо потрібен
+using MuzoCRM.Domain.Models;
 
 namespace MuzoCRM.WebApi.Controllers;
 
 [ApiController]
 [Route("api/infos")]
-[Authorize] // 🔒 Вимагаємо авторизацію через JWT
+[Authorize]
 public class StatisticsController : ControllerBase
 {
     private readonly StatisticsService _statisticsService;
@@ -19,7 +19,6 @@ public class StatisticsController : ControllerBase
         _statisticsService = statisticsService;
     }
 
-    // --- Допоміжний метод для отримання UserId та Role з JWT ---
     private (int UserId, RoleType Role) GetCurrentUser()
     {
         var userIdClaim = User.FindFirstValue(ClaimTypes.NameIdentifier);

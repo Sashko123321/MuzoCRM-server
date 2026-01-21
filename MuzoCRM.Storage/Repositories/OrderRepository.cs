@@ -14,14 +14,13 @@ public class OrderRepository : IOrderRepository
         _context = context;
     }
 
-    // ---------------- GET ORDERS WITH FILTER ----------------
     public async Task<Order[]> GetOrders(OrderFilter filter)
     {
         var query = _context.Orders
             .Include(o => o.User)
             .Include(o => o.Carrier)
             .Include(o => o.Cargos)
-            .AsNoTracking() // 🔹 Для швидкого читання
+            .AsNoTracking()
             .AsQueryable();
 
         if (filter.Status.HasValue)
@@ -42,7 +41,6 @@ public class OrderRepository : IOrderRepository
         return await query.ToArrayAsync();
     }
 
-    // ---------------- GET BY ID ----------------
     public async Task<Order?> Get(int id)
     {
         return await _context.Orders
@@ -52,7 +50,6 @@ public class OrderRepository : IOrderRepository
             .FirstOrDefaultAsync(o => o.Id == id);
     }
 
-    // ---------------- ADD ----------------
     public async Task<Order?> Add(Order order)
     {
         _context.Orders.Add(order);
@@ -60,7 +57,6 @@ public class OrderRepository : IOrderRepository
         return order;
     }
 
-    // ---------------- UPDATE ----------------
     public async Task<Order?> Update(Order order)
     {
         var existing = await _context.Orders
@@ -71,12 +67,8 @@ public class OrderRepository : IOrderRepository
         if (existing == null)
             return null;
 
-        // 🔹 Конкурентність (якщо RowVersion використовується)
-        // _context.Entry(existing).OriginalValues["RowVersion"] = order.RowVersion;
-
         _context.Entry(existing).CurrentValues.SetValues(order);
 
-        // 🔹 Оновлюємо Cargos, якщо вони є
         foreach (var cargo in order.Cargos)
         {
             var existingCargo = existing.Cargos.FirstOrDefault(c => c.Id == cargo.Id);
@@ -84,7 +76,6 @@ public class OrderRepository : IOrderRepository
                 _context.Entry(existingCargo).CurrentValues.SetValues(cargo);
         }
 
-        // 🔹 Оновлюємо Carrier, якщо зміни
         if (order.Carrier != null && existing.Carrier != null)
         {
             _context.Entry(existing.Carrier).CurrentValues.SetValues(order.Carrier);
@@ -94,7 +85,6 @@ public class OrderRepository : IOrderRepository
         return existing;
     }
 
-    // ---------------- DELETE ----------------
     public async Task<Order?> Delete(int id)
     {
         var order = await _context.Orders
@@ -105,7 +95,6 @@ public class OrderRepository : IOrderRepository
         if (order == null)
             return null;
 
-        // 🔓 Активуємо Carrier і Cargos
         if (order.Carrier != null)
             order.Carrier.IsActive = true;
 
@@ -118,7 +107,6 @@ public class OrderRepository : IOrderRepository
         return order;
     }
 
-    // ---------------- DELETE ORDERS WITHOUT CARGOS ----------------
     public async Task<int> DeleteOrdersWithoutCargos()
     {
         var ordersToDelete = await _context.Orders

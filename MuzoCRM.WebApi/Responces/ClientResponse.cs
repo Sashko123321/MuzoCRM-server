@@ -11,5 +11,5 @@ public class ClientResponse
     public ClientType Type { get; set; }
     public string? Email { get; set; }
     public string? Phone { get; set; }
-    public int CargoCount { get; set; } // кількість вантажів
+    public int CargoCount { get; set; }
 }

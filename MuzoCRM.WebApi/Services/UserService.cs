@@ -27,7 +27,6 @@ public class UserService
         _jwtSettings = jwtOptions.Value;
     }
 
-    // ---------------- REGISTER ----------------
     public async Task<UserResponce?> Register(RegisterRequest request)
     {
         if (string.IsNullOrWhiteSpace(request.PhoneNumber) || string.IsNullOrWhiteSpace(request.Password))
@@ -50,7 +49,6 @@ public class UserService
         return MapToResponce(created);
     }
 
-    // ---------------- LOGIN ----------------
     public async Task<AuthResultResponse?> Login(string phoneNumber, string password)
     {
         var user = await _repository.GetByPhoneNumber(phoneNumber);
@@ -62,7 +60,6 @@ public class UserService
         return await GenerateTokensForUser(user);
     }
 
-    // ---------------- Refresh token ----------------
     public async Task<AuthResultResponse?> RefreshToken(string refreshToken)
     {
         var token = await _repository.GetRefreshToken(refreshToken);
@@ -87,7 +84,6 @@ public class UserService
         return true;
     }
 
-    // ---------------- CRUD ----------------
     public async Task<PagedResponse<UserResponce>> GetUsers(UserFilter filter)
     {
         var users = await _repository.GetUsers(filter);
@@ -148,7 +144,6 @@ public class UserService
         return MapToResponce(await _repository.Update(targetUser));
     }
 
-    // ---------------- HELPERS ----------------
     private UserResponce MapToResponce(User user) => new()
     {
         Id = user.Id,
@@ -161,7 +156,6 @@ public class UserService
 
     private async Task<AuthResultResponse> GenerateTokensForUser(User user)
     {
-        // 🔹 JWT token
         var claims = new[]
         {
             new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
@@ -180,7 +174,6 @@ public class UserService
             signingCredentials: creds
         );
 
-        // 🔹 refresh token
         var refreshToken = new RefreshToken
         {
             Token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(64)),

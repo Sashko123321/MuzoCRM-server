@@ -6,5 +6,5 @@ public class OrderShortResponse
     public List<string> CargosDescription { get; set; }
     public string StatusOrder { get; set; }
 
-    public DateTime CreatedAt { get; set; } // 🔥 ОБОВʼЯЗКОВО
+    public DateTime CreatedAt { get; set; }
 }

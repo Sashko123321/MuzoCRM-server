@@ -13,6 +13,5 @@ public class CarrierResponce
     public bool IsActive { get; set; }
 
     public ICollection<string> FilesBase64 { get; set; } = new List<string>();
-    // Нове поле для регіонів
     public List<DirectionForward> Regions { get; set; } = new();
 }

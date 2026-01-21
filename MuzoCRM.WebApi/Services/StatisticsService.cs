@@ -21,7 +21,6 @@ public class StatisticsService
         _carrierRepo = carrierRepo;
     }
 
-    // ---------------- Orders Statistics ----------------
     public async Task<OrderCountResponse> GetOrderStats(int userId, RoleType role)
     {
         var orders = await GetOrdersFiltered(userId, role);
@@ -67,7 +66,6 @@ public class StatisticsService
         return orders;
     }
 
-    // ---------------- Cargo Statistics ----------------
     public async Task<CargoCountResponse> GetCargoStats(int userId, RoleType role)
     {
         var cargos = await _cargoRepo.GetCargos(new CargoFilter { Limit = 0 });
@@ -82,7 +80,6 @@ public class StatisticsService
         };
     }
 
-    // ---------------- Carrier Statistics ----------------
     public async Task<CarrierCountResponse> GetCarrierStats(int userId, RoleType role)
     {
         var carriers = await _carrierRepo.GetCarriers(new CarrierFilter { Limit = 0 });
@@ -97,7 +94,6 @@ public class StatisticsService
         };
     }
 
-    // ---------------- Weekly Activity ----------------
     public async Task<List<WeeklyActivityResponse>> GetWeeklyActivityAsync(int userId, RoleType role)
     {
         var fromDate = TimeHelper.NowKyiv().Date.AddDays(-6);
@@ -127,7 +123,6 @@ public class StatisticsService
             .ToList();
     }
 
-    // ---------------- Recent Orders ----------------
     public async Task<List<RecentOrderResponse>> GetRecentOrdersAsync(int userId, RoleType role)
     {
         var orders = (await GetOrdersFiltered(userId, role))
@@ -145,7 +140,6 @@ public class StatisticsService
         return orders;
     }
 
-    // ---------------- Helper ----------------
     private async Task<Order[]> GetOrdersFiltered(int userId, RoleType role)
     {
         var filter = new OrderFilter { Limit = 0 };

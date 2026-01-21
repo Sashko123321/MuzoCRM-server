@@ -10,7 +10,7 @@ namespace MuzoCRM.WebApi.Controllers;
 
 [ApiController]
 [Route("api/orders")]
-[Authorize] // всі ендпоінти тільки для авторизованих
+[Authorize]
 public class OrderController : ControllerBase
 {
     private readonly OrderService _orderService;
@@ -20,7 +20,6 @@ public class OrderController : ControllerBase
         _orderService = orderService;
     }
 
-    // ---------------- Create ----------------
     [HttpPost]
     public async Task<IActionResult> Create([FromBody] OrderRequest request)
     {
@@ -32,7 +31,6 @@ public class OrderController : ControllerBase
         return Ok(order);
     }
 
-    // ---------------- Get all ----------------
     [HttpGet]
     public async Task<IActionResult> Get([FromQuery] OrderFilter filter)
     {
@@ -49,7 +47,6 @@ public class OrderController : ControllerBase
     }
 
 
-    // ---------------- Get by ID ----------------
     [HttpGet("{id:int}")]
     public async Task<IActionResult> GetById(int id)
     {
@@ -58,7 +55,6 @@ public class OrderController : ControllerBase
         return Ok(order);
     }
 
-    // ---------------- Update status ----------------
     [HttpPatch("{id:int}/status")]
     public async Task<IActionResult> UpdateStatus(int id, [FromBody] OrderStatus status)
     {
@@ -67,7 +63,6 @@ public class OrderController : ControllerBase
         return Ok(updated);
     }
 
-    // ---------------- Delete ----------------
     [HttpDelete("{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {

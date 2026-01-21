@@ -15,7 +15,6 @@ using MuzoCRM.WebApi.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 
-// ------------------- 🔐 PASSWORD HASH TEST -------------------
 //var passwordHasher = new PasswordHasher<object>();
 
 //var plainPassword = "admin123"; // ТЕСТОВИЙ пароль
@@ -26,7 +25,7 @@ var builder = WebApplication.CreateBuilder(args);
 //Console.WriteLine($"Hash: {hashedPassword}");
 //Console.WriteLine("================================");
 
-// ------------------- 1️⃣ CORS -------------------
+// ------------------- CORS -------------------
 var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
 builder.Services.AddCors(options =>
 {
@@ -39,7 +38,7 @@ builder.Services.AddCors(options =>
         });
 });
 
-// ------------------- 2️⃣ Swagger -------------------
+// ------------------- Swagger -------------------
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
@@ -70,16 +69,16 @@ builder.Services.AddSwaggerGen(c =>
 });
 
 
-// ------------------- 3️⃣ Configuration -------------------
+// -------------------  Configuration -------------------
 builder.Services.Configure<JwtSettings>(builder.Configuration.GetSection("Jwt"));
 var jwtSettings = builder.Configuration.GetSection("Jwt").Get<JwtSettings>();
 
-// ------------------- 4️⃣ DbContext -------------------
+// -------------------  DbContext -------------------
 builder.Services.AddDbContext<DataContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("MuzoCRM")));
 
 
-// ------------------- 5️⃣ Dependency Injection -------------------
+// ------------------- Dependency Injection -------------------
 builder.Services.AddScoped<ICargoRepository, CargoRepository>();
 builder.Services.AddScoped<ICarrierRepository, CarrierRepository>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
@@ -98,7 +97,7 @@ builder.Services.AddScoped<ClientService>();
 builder.Services.AddMuzoTelegram(builder.Configuration);
 
 
-// ------------------- 6️⃣ JWT Authentication -------------------
+// -------------------  JWT Authentication -------------------
 builder.Services.AddAuthentication(options =>
 {
     options.DefaultAuthenticateScheme = Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme;
@@ -118,7 +117,7 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
-// ------------------- 7️⃣ Controllers -------------------
+// -------------------  Controllers -------------------
 builder.Services.AddControllers().AddJsonOptions(opts =>
 {
     opts.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
@@ -135,7 +134,7 @@ app.UseSwaggerUI();
 using var serviceScope = app.Services.CreateScope();
 using var dbContext = serviceScope.ServiceProvider.GetService<DataContext>();
 
-// Применяем миграции
+
 dbContext?.Database.Migrate();
 
 // ======== Автоматичне створення Адміна ========

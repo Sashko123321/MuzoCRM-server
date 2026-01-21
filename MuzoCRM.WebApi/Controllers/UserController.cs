@@ -19,7 +19,6 @@ public class UserController : ControllerBase
         _userService = userService;
     }
 
-    // ---------------- Registration ----------------
     [Authorize(Roles = "Admin")]
     [HttpPost("register")]
     [AllowAnonymous]
@@ -32,7 +31,6 @@ public class UserController : ControllerBase
         return Ok(created);
     }
 
-    // ---------------- Login ----------------
     [HttpPost("login")]
     [AllowAnonymous]
     public async Task<IActionResult> Login([FromBody] LoginRequest request)
@@ -45,7 +43,6 @@ public class UserController : ControllerBase
         return Ok(result);
     }
 
-    // ---------------- Admin-only endpoints ----------------
     [Authorize(Roles = "Admin")]
     [HttpGet]
     public async Task<IActionResult> Get([FromQuery] UserFilter filter) =>
@@ -87,7 +84,7 @@ public class UserController : ControllerBase
 
         var updated = await _userService.UpdateActivityWithRoleCheck(id, isActive, currentUserId, currentRole);
         if (updated == null)
-            return Forbid(); // недоступно для цієї ролі або не в команді Curator
+            return Forbid();
 
         return Ok(updated);
     }
