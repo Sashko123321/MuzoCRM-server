@@ -10,7 +10,6 @@ public class Cargo : BaseModel
     public double WeightKg { get; set; }
     public string Dimensions { get; set; } = null!;
     
-    // Зв'язок із клієнтом
     public int ClientId { get; set; }
     public Client Client { get; set; } = null!;
 

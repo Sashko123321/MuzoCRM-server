@@ -1,12 +1,16 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.WebApi", "MuzoCRM.WebApi\MuzoCRM.WebApi.csproj", "{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Api", "MuzoCRM.Api\MuzoCRM.Api.csproj", "{1999EC2D-793E-4835-BBC3-E54B5BF67F7B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Domain", "MuzoCRM.Domain\MuzoCRM.Domain.csproj", "{355BBFE0-24CA-4D47-A575-E555F52FF089}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Storage", "MuzoCRM.Storage\MuzoCRM.Storage.csproj", "{3A9704B9-8A88-48BB-9740-977A56635EE9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Infrastructure", "MuzoCRM.Infrastructure\MuzoCRM.Infrastructure.csproj", "{3A9704B9-8A88-48BB-9740-977A56635EE9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Telegram", "MuzoCRM.Telegram\MuzoCRM.Telegram.csproj", "{55E2B9DA-BA26-44DB-85A3-E1BE863CD1A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Application", "MuzoCRM.Application\MuzoCRM.Application.csproj", "{4C2F7D1E-450B-4B1D-8725-F4C2F277FBD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuzoCRM.Shared", "MuzoCRM.Shared\MuzoCRM.Shared.csproj", "{7AC45AA9-A095-4CBE-8C6D-B4879048AF03}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -30,5 +34,13 @@ Global
 		{55E2B9DA-BA26-44DB-85A3-E1BE863CD1A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55E2B9DA-BA26-44DB-85A3-E1BE863CD1A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55E2B9DA-BA26-44DB-85A3-E1BE863CD1A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C2F7D1E-450B-4B1D-8725-F4C2F277FBD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C2F7D1E-450B-4B1D-8725-F4C2F277FBD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C2F7D1E-450B-4B1D-8725-F4C2F277FBD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C2F7D1E-450B-4B1D-8725-F4C2F277FBD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AC45AA9-A095-4CBE-8C6D-B4879048AF03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AC45AA9-A095-4CBE-8C6D-B4879048AF03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AC45AA9-A095-4CBE-8C6D-B4879048AF03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AC45AA9-A095-4CBE-8C6D-B4879048AF03}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

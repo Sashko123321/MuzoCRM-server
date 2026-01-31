@@ -5,10 +5,11 @@ namespace MuzoCRM_server_DAL.Entities;
 public class RefreshToken
 {
     public int Id { get; set; }
-    public string Token { get; set; } = null!;
     public int UserId { get; set; }
+    public string Token { get; set; } = string.Empty;
     public DateTime Expires { get; set; }
+    public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
     public bool IsRevoked { get; set; } = false;
 
-    public User User { get; set; } = null!;
+    public virtual User User { get; set; } = null!;
 }

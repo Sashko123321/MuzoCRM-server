@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "J6v8VCN11Dc=",
+  "dgSpecHash": "ivgPidvphZA=",
   "success": true,
-  "projectFilePath": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.Telegram\\MuzoCRM.Telegram.csproj",
+  "projectFilePath": "E:\\MuzoCRM-server\\MuzoCRM.Telegram\\MuzoCRM.Telegram.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sasha\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\sasha\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

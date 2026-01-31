@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Tht0ykuzcvA=",
+  "dgSpecHash": "5ZzBCIa6tmc=",
   "success": true,
-  "projectFilePath": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
+  "projectFilePath": "E:\\MuzoCRM-server\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sasha\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\sasha\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

@@ -1,14 +1,15 @@
 using MuzoCRM.Domain.Models;
 using MuzoCRM.Domain.Models.Filters;
+using System.Threading;
+using PowerUp.Domain.Responses;
 
 namespace MuzoCRM.Domain.Interfaces.Repositories;
 
 public interface IPaymentRepository
 {
-    Task<OrderPayment[]> GetPayments(PaymentFilter filter);
-    Task<OrderPayment?> Get(int id);
-    Task<OrderPayment?> Add(OrderPayment payment);
-    Task<OrderPayment?> Update(OrderPayment payment);
-    Task<OrderPayment[]> GetUserPayments(int userId, PaymentStatus? status);
-
+    Task<ResponseList<OrderPayment>> GetAll(PaymentFilter filter, CancellationToken cancellationToken = default);
+    ValueTask<OrderPayment?> GetById(int id, CancellationToken cancellationToken = default);
+    void Add(OrderPayment payment);
+    void Update(OrderPayment payment);
+    Task<ResponseList<OrderPayment>> GetUserPayments(int userId, PaymentStatus? status, CancellationToken cancellationToken = default);
 }

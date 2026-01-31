@@ -4013,11 +4013,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
+      "projectUniqueName": "E:\\MuzoCRM-server\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
       "projectName": "MuzoCRM.Domain",
-      "projectPath": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
+      "projectPath": "E:\\MuzoCRM-server\\MuzoCRM.Domain\\MuzoCRM.Domain.csproj",
       "packagesPath": "C:\\Users\\sasha\\.nuget\\packages\\",
-      "outputPath": "E:\\MuzoCRM\\MuzoCRM\\MuzoCRM.Domain\\obj\\",
+      "outputPath": "E:\\MuzoCRM-server\\MuzoCRM.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
