@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "JOC/eUsmTbY=",
+  "success": true,
+  "projectFilePath": "E:\\MuzoCRM-server\\MuzoCRM.Shared\\MuzoCRM.Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sasha\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

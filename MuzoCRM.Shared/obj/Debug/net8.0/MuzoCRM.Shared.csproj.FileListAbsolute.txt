@@ -1,0 +1,13 @@
+E:\MuzoCRM-server\MuzoCRM.Shared\bin\Debug\net8.0\MuzoCRM.Shared.deps.json
+E:\MuzoCRM-server\MuzoCRM.Shared\bin\Debug\net8.0\MuzoCRM.Shared.dll
+E:\MuzoCRM-server\MuzoCRM.Shared\bin\Debug\net8.0\MuzoCRM.Shared.pdb
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.csproj.AssemblyReference.cache
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.AssemblyInfoInputs.cache
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.AssemblyInfo.cs
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.csproj.CoreCompileInputs.cache
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.sourcelink.json
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.dll
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\refint\MuzoCRM.Shared.dll
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\MuzoCRM.Shared.pdb
+E:\MuzoCRM-server\MuzoCRM.Shared\obj\Debug\net8.0\ref\MuzoCRM.Shared.dll
