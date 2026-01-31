@@ -303,3 +303,8 @@
   Memory: 13,93 MB
   Uptime: 9492 sec
 
+[2026-01-31 13:39:02] Health check:
+  DB: OK
+  Memory: 6,01 MB
+  Uptime: 10302 sec
+

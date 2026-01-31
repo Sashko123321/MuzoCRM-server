@@ -1,0 +1,196 @@
+2026-01-31 13:38:59.311 +02:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-01-31 13:38:59.504 +02:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-01-31 13:39:00.227 +02:00 [WRN] The property 'Carrier.Regions' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2026-01-31 13:39:00.411 +02:00 [DBG] Entity Framework Core 8.0.22 initialized 'DataContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.22' with options: None
+2026-01-31 13:39:00.433 +02:00 [DBG] Creating DbConnection.
+2026-01-31 13:39:00.474 +02:00 [DBG] Created DbConnection. (37ms).
+2026-01-31 13:39:00.478 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.282 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.290 +02:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-31 13:39:02.300 +02:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (5ms).
+2026-01-31 13:39:02.302 +02:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (13ms).
+2026-01-31 13:39:02.310 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.345 +02:00 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.351 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.364 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (8ms).
+2026-01-31 13:39:02.368 +02:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-31 13:39:02.368 +02:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.368 +02:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.369 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.370 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.371 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.386 +02:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.387 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.387 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.406 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.406 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.406 +02:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-31 13:39:02.406 +02:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.406 +02:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.407 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-01-31 13:39:02.411 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-01-31 13:39:02.414 +02:00 [DBG] Closing data reader to 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.416 +02:00 [DBG] A data reader for 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 2ms reading results.
+2026-01-31 13:39:02.417 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.417 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.421 +02:00 [DBG] Migrating using database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.428 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.431 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.433 +02:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-31 13:39:02.433 +02:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.433 +02:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.434 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.452 +02:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.456 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.457 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.460 +02:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-31 13:39:02.460 +02:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.460 +02:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.460 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.460 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.461 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.474 +02:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.475 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.475 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.477 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.478 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.478 +02:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-31 13:39:02.478 +02:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.478 +02:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.478 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.480 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.480 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.480 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.480 +02:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-01-31 13:39:02.480 +02:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.481 +02:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2026-01-31 13:39:02.481 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.481 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.481 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.482 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-01-31 13:39:02.482 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.482 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.485 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.485 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.485 +02:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-31 13:39:02.485 +02:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.485 +02:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.486 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-01-31 13:39:02.490 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-01-31 13:39:02.497 +02:00 [DBG] Closing data reader to 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.498 +02:00 [DBG] A data reader for 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 7ms reading results.
+2026-01-31 13:39:02.498 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.498 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.505 +02:00 [INF] No migrations were applied. The database is already up to date.
+2026-01-31 13:39:02.573 +02:00 [DBG] Compiling query expression: 
+'DbSet<User>()
+    .AsNoTracking()
+    .Where(u => (int)u.Role == 1)'
+2026-01-31 13:39:02.822 +02:00 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<User>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: User.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: User.CreatedAt (DateTime) Required, 1], [Property: User.DeletedAt (DateTime?), 2], [Property: User.FirstName (string) Required MaxLength(100), 3], [Property: User.IsActive (bool) Required Sentinel:True ValueGenerated.OnAdd, 4], [Property: User.LastName (string) Required MaxLength(100), 5], [Property: User.PasswordHash (string) Required, 6], [Property: User.PhoneNumber (string) Required MaxLength(30), 7], [Property: User.Role (RoleType) Required MaxLength(50), 8], [Property: User.RowVersion (byte[]) Required Concurrency BeforeSave:Ignore AfterSave:Ignore ValueGenerated.OnAddOrUpdate, 9], [Property: User.UpdatedAt (DateTime?), 10] }
+        SELECT u.Id, u.CreatedAt, u.DeletedAt, u.FirstName, u.IsActive, u.LastName, u.PasswordHash, u.PhoneNumber, u.Role, u.RowVersion, u.UpdatedAt
+        FROM Users AS u
+        WHERE u.Role == 1), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, User>, 
+    MuzoCRM.Infrastructure.DataContext, 
+    False, 
+    False, 
+    True
+)'
+2026-01-31 13:39:02.863 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.863 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.863 +02:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-01-31 13:39:02.863 +02:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.863 +02:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2026-01-31 13:39:02.864 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[CreatedAt], [u].[DeletedAt], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[RowVersion], [u].[UpdatedAt]
+FROM [Users] AS [u]
+WHERE [u].[Role] = 1
+2026-01-31 13:39:02.872 +02:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[CreatedAt], [u].[DeletedAt], [u].[FirstName], [u].[IsActive], [u].[LastName], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[RowVersion], [u].[UpdatedAt]
+FROM [Users] AS [u]
+WHERE [u].[Role] = 1
+2026-01-31 13:39:02.884 +02:00 [DBG] Closing data reader to 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.884 +02:00 [DBG] A data reader for 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' is being disposed after spending 12ms reading results.
+2026-01-31 13:39:02.884 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.884 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.887 +02:00 [DBG] 'DataContext' disposed.
+2026-01-31 13:39:02.890 +02:00 [DBG] Disposing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.891 +02:00 [DBG] Disposed connection to database '' on server '' (1ms).
+2026-01-31 13:39:02.895 +02:00 [DBG] Hosting starting
+2026-01-31 13:39:02.905 +02:00 [INF] User profile is available. Using 'C:\Users\sasha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-01-31 13:39:02.916 +02:00 [DBG] Reading data from file 'C:\Users\sasha\AppData\Local\ASP.NET\DataProtection-Keys\key-f2e41e9c-d7d6-4650-91ec-7ab39ee08a3b.xml'.
+2026-01-31 13:39:02.927 +02:00 [DBG] Found key {f2e41e9c-d7d6-4650-91ec-7ab39ee08a3b}.
+2026-01-31 13:39:02.939 +02:00 [DBG] Considering key {f2e41e9c-d7d6-4650-91ec-7ab39ee08a3b} with expiration date 2026-02-20 16:23:09Z as default key.
+2026-01-31 13:39:02.943 +02:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-31 13:39:02.943 +02:00 [DBG] Decrypting secret element using Windows DPAPI.
+2026-01-31 13:39:02.945 +02:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-01-31 13:39:02.945 +02:00 [DBG] Entity Framework Core 8.0.22 initialized 'DataContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.22' with options: None
+2026-01-31 13:39:02.948 +02:00 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-01-31 13:39:02.949 +02:00 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-01-31 13:39:02.950 +02:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-01-31 13:39:02.950 +02:00 [DBG] Creating DbConnection.
+2026-01-31 13:39:02.950 +02:00 [DBG] Using key {f2e41e9c-d7d6-4650-91ec-7ab39ee08a3b} as the default key.
+2026-01-31 13:39:02.950 +02:00 [DBG] Created DbConnection. (0ms).
+2026-01-31 13:39:02.950 +02:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.950 +02:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2026-01-31 13:39:02.950 +02:00 [DBG] Opening connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.951 +02:00 [DBG] Opened connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.951 +02:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.951 +02:00 [DBG] Key ring with default key {f2e41e9c-d7d6-4650-91ec-7ab39ee08a3b} was loaded during application startup.
+2026-01-31 13:39:02.952 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-01-31 13:39:02.952 +02:00 [DBG] Closing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.952 +02:00 [DBG] Closed connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB' (0ms).
+2026-01-31 13:39:02.953 +02:00 [DBG] 'DataContext' disposed.
+2026-01-31 13:39:02.953 +02:00 [DBG] Disposing connection to database 'MuzoCRM' on server '(localdb)\MSSQLLocalDB'.
+2026-01-31 13:39:02.953 +02:00 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-01-31 13:39:03.026 +02:00 [DBG] Loaded hosting startup assembly MuzoCRM.Api
+2026-01-31 13:39:03.026 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-01-31 13:39:03.026 +02:00 [INF] Hosting environment: Development
+2026-01-31 13:39:03.026 +02:00 [INF] Content root path: E:\MuzoCRM-server\MuzoCRM.Api
+2026-01-31 13:39:03.027 +02:00 [DBG] Hosting started
+2026-01-31 13:39:03.055 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44385/swagger/index.html - null null
+2026-01-31 13:39:03.058 +02:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-01-31 13:39:03.078 +02:00 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-01-31 13:39:03.079 +02:00 [DBG] Request did not match any endpoints
+2026-01-31 13:39:03.311 +02:00 [DBG] Connection ID "18302628933683642375" disconnecting.
+2026-01-31 13:39:03.314 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44385/swagger/index.html - 200 null text/html;charset=utf-8 265.0457ms
+2026-01-31 13:39:03.453 +02:00 [INF] Request starting HTTP/2 GET https://localhost:44385/swagger/v1/swagger.json - null null
+2026-01-31 13:39:03.453 +02:00 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-01-31 13:39:03.453 +02:00 [DBG] Request did not match any endpoints
+2026-01-31 13:39:03.705 +02:00 [DBG] Connection ID "18014398540352061449" disconnecting.
+2026-01-31 13:39:03.705 +02:00 [INF] Request finished HTTP/2 GET https://localhost:44385/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 251.9197ms
+2026-01-31 13:39:26.502 +02:00 [INF] Application is shutting down...
+2026-01-31 13:39:26.503 +02:00 [DBG] Hosting stopping
+2026-01-31 13:39:26.504 +02:00 [DBG] Hosting stopped
